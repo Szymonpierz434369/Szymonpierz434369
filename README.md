@@ -16,7 +16,6 @@ Informatics & Econometrics student at **AGH University of Krakow**, looking for 
 |---|---|
 | **[Kursor – football match statistics model](https://github.com/Szymonpierz434369/football-match-analytics)** | Data pipeline from a REST API, Poisson / negative binomial models, backtests on ~1,400 matches, calibration analysis |
 | **[Vinted Listing Assistant](https://github.com/Szymonpierz434369/vinted-listing-assistant)** | Chrome extension + Claude API that drafts listings and suggests prices – process automation |
-| **[Markizeta product importer](https://github.com/Szymonpierz434369/markizeta-product-importer)** | Collects product data from a supplier's B2B panel, applies pricing and stock rules for an online store |
 | **[Web analytics case studies](https://github.com/Szymonpierz434369/web-analytics-case-studies)** | GA4, Consent Mode v2, Google Ads conversion tracking and local SEO on three live WordPress sites |
 | **[CSV → boxplot](https://github.com/Szymonpierz434369/projekt_python)** | Python team project: data validation and visualisation with pandas & matplotlib |
 | **[Microsoft SQL Server course](https://github.com/434417/sql-dev)** | Team-written SQL course (MkDocs) – I wrote the SELECT, INSERT/UPDATE/DELETE and theory chapters |
