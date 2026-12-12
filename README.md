@@ -14,7 +14,7 @@ Informatics & Econometrics student at **AGH University of Krakow**, looking for 
 
 | Project | What it shows |
 |---|---|
-| **[Kursor – football match statistics model](https://github.com/Szymonpierz434369/KuponLab-Analiza--meczy-pi-ki-no-nej)** | Data pipeline from a REST API, Poisson / negative binomial models, backtests on ~1,400 matches, calibration analysis |
+| **[Kursor – football match statistics model](https://github.com/Szymonpierz434369/football-match-analytics)** | Data pipeline from a REST API, Poisson / negative binomial models, backtests on ~1,400 matches, calibration analysis |
 | **[Vinted Listing Assistant](https://github.com/Szymonpierz434369/vinted-listing-assistant)** | Chrome extension + Claude API that drafts listings and suggests prices – process automation |
 | **[Markizeta product importer](https://github.com/Szymonpierz434369/markizeta-product-importer)** | Collects product data from a supplier's B2B panel, applies pricing and stock rules for an online store |
 | **[Web analytics case studies](https://github.com/Szymonpierz434369/web-analytics-case-studies)** | GA4, Consent Mode v2, Google Ads conversion tracking and local SEO on three live WordPress sites |
