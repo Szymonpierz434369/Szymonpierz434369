@@ -22,6 +22,6 @@ Informatics & Econometrics student at **AGH University of Krakow**, looking for 
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/szymon-pierz-02a749376/) · szymon.pierz@poczta.onet.pl
+📫 [LinkedIn](https://www.linkedin.com/in/szymon-pierz-02a749376/) · szymonpierz633@gmail.com
 
 <sub>🇵🇱 Student Informatyki i Ekonometrii na AGH. Szukam pracy jako junior analityk (danych / biznesowy / marketingowy) w Krakowie.</sub>
